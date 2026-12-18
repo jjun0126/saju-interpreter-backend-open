@@ -1,0 +1,33 @@
+{
+  "kind": "Selected original source files, copied without changes",
+  "files": [
+    {
+      "path": "src/main/java/com/sajuinterpreter/common/exception/ErrorCode.java",
+      "sha256": "585c3741eecfc90b60111494c8faf633b5b6b4bbefbb9e9a64e6bcc72d8993d0"
+    },
+    {
+      "path": "src/main/java/com/sajuinterpreter/common/exception/BusinessException.java",
+      "sha256": "60d378de57ae1d3b79d710e2ddd3dd4b5955bf0013a174b1aa7bd565026cbeed"
+    },
+    {
+      "path": "src/main/java/com/sajuinterpreter/common/exception/CommonErrorCode.java",
+      "sha256": "f6f41317a0d45bee31faad0f0e4c177c506f63874d5bcc80d76dc7c5526baca8"
+    },
+    {
+      "path": "src/main/java/com/sajuinterpreter/common/response/ApiResponse.java",
+      "sha256": "909f3ba7b72d5da794da1c5bd32561beff33c41cddb8ed4828df3142e5dddbfa"
+    },
+    {
+      "path": "src/main/java/com/sajuinterpreter/common/response/RawJsonValue.java",
+      "sha256": "d7c07d699b08f94b989ad73ed989591ef39248c15e25fec2e33949ff6bd804c2"
+    },
+    {
+      "path": "src/main/java/com/sajuinterpreter/common/entity/BaseCreationEntity.java",
+      "sha256": "fb5bc3e662fdf57160d25acd2930a8db10f7806e4d36800aab343dfb0f76b5c3"
+    },
+    {
+      "path": "src/main/java/com/sajuinterpreter/common/entity/BaseAuditEntity.java",
+      "sha256": "500db327fbb1f681b5f224afcc2016ba052f7dc3191d4c527a5a571bb12d35d0"
+    }
+  ]
+}
