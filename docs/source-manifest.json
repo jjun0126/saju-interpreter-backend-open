@@ -1,33 +1,222 @@
 {
-  "kind": "Selected original source files, copied without changes",
+  "kind": "Selected actual project source; unchanged files and explicitly redacted excerpts are distinguished",
   "files": [
     {
-      "path": "src/main/java/com/sajuinterpreter/common/exception/ErrorCode.java",
-      "sha256": "585c3741eecfc90b60111494c8faf633b5b6b4bbefbb9e9a64e6bcc72d8993d0"
-    },
-    {
-      "path": "src/main/java/com/sajuinterpreter/common/exception/BusinessException.java",
-      "sha256": "60d378de57ae1d3b79d710e2ddd3dd4b5955bf0013a174b1aa7bd565026cbeed"
-    },
-    {
-      "path": "src/main/java/com/sajuinterpreter/common/exception/CommonErrorCode.java",
-      "sha256": "f6f41317a0d45bee31faad0f0e4c177c506f63874d5bcc80d76dc7c5526baca8"
-    },
-    {
-      "path": "src/main/java/com/sajuinterpreter/common/response/ApiResponse.java",
-      "sha256": "909f3ba7b72d5da794da1c5bd32561beff33c41cddb8ed4828df3142e5dddbfa"
-    },
-    {
-      "path": "src/main/java/com/sajuinterpreter/common/response/RawJsonValue.java",
-      "sha256": "d7c07d699b08f94b989ad73ed989591ef39248c15e25fec2e33949ff6bd804c2"
+      "path": "src/main/java/com/sajuinterpreter/common/entity/BaseAuditEntity.java",
+      "publication": "unchanged",
+      "sha256": "f06177f3b8c35e51a60a43bdf6373d51751876e3f0e2572851a8cabb2cc57bb0"
     },
     {
       "path": "src/main/java/com/sajuinterpreter/common/entity/BaseCreationEntity.java",
-      "sha256": "fb5bc3e662fdf57160d25acd2930a8db10f7806e4d36800aab343dfb0f76b5c3"
+      "publication": "unchanged",
+      "sha256": "892d5b5e8e9c82d93b33c31dc9ec5f736084dc978a248005921fa96461dfc0d0"
     },
     {
-      "path": "src/main/java/com/sajuinterpreter/common/entity/BaseAuditEntity.java",
-      "sha256": "500db327fbb1f681b5f224afcc2016ba052f7dc3191d4c527a5a571bb12d35d0"
+      "path": "src/main/java/com/sajuinterpreter/common/exception/BusinessException.java",
+      "publication": "unchanged",
+      "sha256": "b721ae97c369f4e8ecf6536eb3bf04a6632d0e6147ea12b5f13a31ac4ea027ab"
+    },
+    {
+      "path": "src/main/java/com/sajuinterpreter/common/exception/CommonErrorCode.java",
+      "publication": "unchanged",
+      "sha256": "c0b22e7bafa0402d0d1805aebbe2a30a4d25722c5b6ae2e7eafb739453badb3a"
+    },
+    {
+      "path": "src/main/java/com/sajuinterpreter/common/exception/ErrorCode.java",
+      "publication": "unchanged",
+      "sha256": "e12c020564abe3ec51558e512b5304083bcabba7ff1d9d93ddaa5c476fefd729"
+    },
+    {
+      "path": "src/main/java/com/sajuinterpreter/common/response/ApiResponse.java",
+      "publication": "unchanged",
+      "sha256": "cca1f9b4e205ad230ee2f1c3d44dd335886c743ac49dd3b2ca5a38b7a04317c0"
+    },
+    {
+      "path": "src/main/java/com/sajuinterpreter/common/response/RawJsonValue.java",
+      "publication": "unchanged",
+      "sha256": "765e07e31f157204efd9fde739e8fa14b103bf822e5559333a7fe78f76b4a942"
+    },
+    {
+      "path": "src/main/java/com/sajuinterpreter/displaytext/DisplayTextController.java",
+      "publication": "unchanged",
+      "sha256": "17efff636dd300df8ab51f24ed22f15e1cefa444d5097dcb503d9bc8ca545edc"
+    },
+    {
+      "path": "src/main/java/com/sajuinterpreter/displaytext/DisplayTextResource.java",
+      "publication": "unchanged",
+      "sha256": "ec89aa86bea9a60582de7de4eaaed2a9dba02fb0ff0ccdf70c2d00ee656fce8c"
+    },
+    {
+      "path": "src/main/java/com/sajuinterpreter/displaytext/DisplayTextResourceRepository.java",
+      "publication": "unchanged",
+      "sha256": "7cb6bf9ed7d348fc798c3023789d9dfc1e1fd086c6040a8ad5a2ee8b5fffa2fd"
+    },
+    {
+      "path": "src/main/java/com/sajuinterpreter/displaytext/DisplayTextService.java",
+      "publication": "unchanged",
+      "sha256": "1cc16e5b1b4238fa602def1bd2b38f3d0c3dc660ba73f4198fd443f6f10fc873"
+    },
+    {
+      "path": "src/main/java/com/sajuinterpreter/homemenu/HomeMenuController.java",
+      "publication": "unchanged",
+      "sha256": "81592b795a34fd50d7acaf1924765ecac21273850e22db8d3dab9e7d7a30b248"
+    },
+    {
+      "path": "src/main/java/com/sajuinterpreter/homemenu/HomeMenuEntry.java",
+      "publication": "unchanged",
+      "sha256": "e6a7d9dbb934f93041d20f30a471f4a842be1835197d33a7bb03d79d7d649c01"
+    },
+    {
+      "path": "src/main/java/com/sajuinterpreter/homemenu/HomeMenuEntryRepository.java",
+      "publication": "unchanged",
+      "sha256": "a749122108663b9e9a0bc4199ea0f713e7b114da949ef396d4c95adda7ea5bf1"
+    },
+    {
+      "path": "src/main/java/com/sajuinterpreter/homemenu/HomeMenuImage.java",
+      "publication": "unchanged",
+      "sha256": "71e22855080d8f25dbad7a91b675af9f73a5ccf9968f49ab79a238bc257d52dd"
+    },
+    {
+      "path": "src/main/java/com/sajuinterpreter/homemenu/HomeMenuImageController.java",
+      "publication": "unchanged",
+      "sha256": "de24e38ec16d6dd665849718396aef556c9faf69097978efd2324dbbf8bee7ca"
+    },
+    {
+      "path": "src/main/java/com/sajuinterpreter/homemenu/HomeMenuImageMetaView.java",
+      "publication": "unchanged",
+      "sha256": "cdeb11d9093a971e95ab3449dde952d097c62a4c65c28147a7feb3a465ba849c"
+    },
+    {
+      "path": "src/main/java/com/sajuinterpreter/homemenu/HomeMenuImagePath.java",
+      "publication": "unchanged",
+      "sha256": "5bb4a9688f5a9e8cfbb8476e0f83374f1a050d2e0215ce8b235331f603338d72"
+    },
+    {
+      "path": "src/main/java/com/sajuinterpreter/homemenu/HomeMenuImageRepository.java",
+      "publication": "unchanged",
+      "sha256": "5e8e57550e4044d46c5e67027057105bc3180f01cd4fe791048d79a4ea922af8"
+    },
+    {
+      "path": "src/main/java/com/sajuinterpreter/homemenu/HomeMenuImageService.java",
+      "publication": "unchanged",
+      "sha256": "b786b6a0755e390ff67c6e9d9a4daa87151ed2b67ff4a66c098dd1e9346808c0"
+    },
+    {
+      "path": "src/main/java/com/sajuinterpreter/homemenu/HomeMenuItemView.java",
+      "publication": "unchanged",
+      "sha256": "f81837edabf17d973f006a04577f7d53edc6bc9c6ee9c1d1c52439b396bced33"
+    },
+    {
+      "path": "src/main/java/com/sajuinterpreter/homemenu/HomeMenuQueryService.java",
+      "publication": "unchanged",
+      "sha256": "e474f571e7c382adb948da19f5cdca9cb5ab6e8bf40008dafc88e475f2776ff4"
+    },
+    {
+      "path": "src/main/java/com/sajuinterpreter/homemenu/HomeMenuService.java",
+      "publication": "unchanged",
+      "sha256": "0c3696006acb8b1352b07c5c96b08aa134bbaa9c30358d1bed61bcdc6a989664"
+    },
+    {
+      "path": "src/main/java/com/sajuinterpreter/notification/NotificationController.java",
+      "publication": "unchanged",
+      "sha256": "92f9b12a5700b6ba1d7892d469c41953abf5b6ee63f657d2e42f3d294cc5f16b"
+    },
+    {
+      "path": "src/main/java/com/sajuinterpreter/notification/NotificationResponse.java",
+      "publication": "unchanged",
+      "sha256": "29171def39d5156fe79afed9e733990f4fb9a8b5864aaf97a28114cb0ddf04ff"
+    },
+    {
+      "path": "src/main/java/com/sajuinterpreter/notification/NotificationService.java",
+      "publication": "excerpt",
+      "sha256": "7da925025ccde33605a2ae7467ed0b064bdd4b6f3648872bf8dd2ca5a062f755",
+      "omissions": [
+        "관리자 기능과 타 서비스 전용 중복 방지 처리 생략"
+      ]
+    },
+    {
+      "path": "src/main/java/com/sajuinterpreter/notification/entity/Notification.java",
+      "publication": "unchanged",
+      "sha256": "287b9a93926bae72f0b6f7f1f2830b37045bac4777ebf0296307af27aca3ab60"
+    },
+    {
+      "path": "src/main/java/com/sajuinterpreter/notification/entity/NotificationRepository.java",
+      "publication": "excerpt",
+      "sha256": "6eca6ca0005f1cc38e3895e2731e778da7fb9ba00bd88105f789afd14bb49f69",
+      "omissions": [
+        "운영 보관기간 정리 쿼리 생략"
+      ]
+    },
+    {
+      "path": "src/main/java/com/sajuinterpreter/notification/entity/NotificationType.java",
+      "publication": "unchanged",
+      "sha256": "153e0ad4dec4c462cb91a7fe7fd0756a2cb807dfa62a111f215357d1cfaadd2d"
+    },
+    {
+      "path": "src/main/java/com/sajuinterpreter/profile/ProfileErrorCode.java",
+      "publication": "unchanged",
+      "sha256": "3035b59ba128312fe3c87d89315c1825d8a8874af968a6fb41d149c63e08498c"
+    },
+    {
+      "path": "src/main/java/com/sajuinterpreter/profile/entity/CalendarType.java",
+      "publication": "unchanged",
+      "sha256": "e1fc5e9b0bd3cf7ebe02662c980963ebb83a3023fc0cc90fc6d058ee2fe5abb9"
+    },
+    {
+      "path": "src/main/java/com/sajuinterpreter/profile/entity/Gender.java",
+      "publication": "unchanged",
+      "sha256": "878f54837f2bad76424cf08d4ffd1cffaae85a971309006f96239ae60b671921"
+    },
+    {
+      "path": "src/main/java/com/sajuinterpreter/profile/entity/SajuProfile.java",
+      "publication": "unchanged",
+      "sha256": "3c7807023f3f387ca942e148f40c956461fe268dcc5ff537bc6a74db4711b68a"
+    },
+    {
+      "path": "src/main/java/com/sajuinterpreter/profile/entity/SajuProfileRepository.java",
+      "publication": "unchanged",
+      "sha256": "48cf4e5f4fedc7ebe0c582b4c4d90279ad807c059f2997071ed587d8b6b008c4"
+    },
+    {
+      "path": "src/main/java/com/sajuinterpreter/profile/management/ProfileManagementController.java",
+      "publication": "excerpt",
+      "sha256": "0aaeea428cf2a98e475e9767bd3bc59cc29f7fa962b78193f9b27c9a0a7b3232",
+      "omissions": [
+        "데이터 정리 엔드포인트 생략"
+      ]
+    },
+    {
+      "path": "src/main/java/com/sajuinterpreter/profile/management/ProfileManagementRequest.java",
+      "publication": "unchanged",
+      "sha256": "2a7971867db111c7dab6bfe62c22d3d55a094b6f5b867b3e75868ecea1af3720"
+    },
+    {
+      "path": "src/main/java/com/sajuinterpreter/profile/management/ProfileManagementResponse.java",
+      "publication": "unchanged",
+      "sha256": "cc3a2020134ebfbbad7dd946fdc9a6a6a2940e5dacc121123e0e8a0353e721ce"
+    },
+    {
+      "path": "src/main/java/com/sajuinterpreter/profile/management/ProfileManagementService.java",
+      "publication": "excerpt",
+      "sha256": "c7a091a2460de58630a2630708031667c95add9908c0adfbf99e2c7ee06bae67",
+      "omissions": [
+        "관리자 보정·이름 변경 및 데이터 정리 구현과 전용 의존성 생략"
+      ]
+    },
+    {
+      "path": "src/main/java/com/sajuinterpreter/profile/management/ProfileRelationshipKeyCatalog.java",
+      "publication": "unchanged",
+      "sha256": "95a2820502e8b749be07027be6f46f36bf424a0c459735922c6b8bc433e7a8c5"
+    },
+    {
+      "path": "src/main/java/com/sajuinterpreter/profile/query/ProfileQueryService.java",
+      "publication": "unchanged",
+      "sha256": "8e78a48e7d0ebc49f1c282f616a17e72d4b950e1823062cdb43f2514a06004e3"
+    },
+    {
+      "path": "src/main/java/com/sajuinterpreter/profile/validation/ProfileBirthInput.java",
+      "publication": "unchanged",
+      "sha256": "aef240a8fa88a1ab024ef458110ce258c61ebce98947d0d58bc23f5899da65b5"
     }
   ]
 }
